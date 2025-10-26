@@ -1,0 +1,5 @@
+{
+  "name": "VeriChain - Decentralized Content Ledger",
+  "description": "A real-time application to securely store and retrieve content on-chain, providing verifiable provenance through content-addressed storage hashes. This interface simulates interaction with a robust, production-grade blockchain infrastructure.",
+  "requestFramePermissions": []
+}

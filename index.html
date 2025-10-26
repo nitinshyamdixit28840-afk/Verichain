@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VeriChain - Decentralized Content Ledger</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': '#0AFFA8',
+              'brand-secondary': '#0AB6FF',
+              'gray-dark': '#0D1117',
+              'gray-medium': '#161B22',
+              'gray-light': '#21262D',
+              'gray-text': '#8B949E',
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              mono: ['Roboto Mono', 'monospace'],
+            },
+            boxShadow: {
+              'glow-primary': '0 0 15px rgba(10, 255, 168, 0.3)',
+              'glow-secondary': '0 0 15px rgba(10, 182, 255, 0.3)',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: 0 },
+                '100%': { opacity: 1 },
+              },
+              fadeOut: {
+                '0%': { opacity: 1 },
+                '100%': { opacity: 0 },
+              },
+              fadeInUp: {
+                '0%': { opacity: 0, transform: 'translateY(20px)' },
+                '100%': { opacity: 1, transform: 'translateY(0)' },
+              },
+              scaleX: {
+                '0%': { transform: 'scaleX(0)' },
+                '100%': { transform: 'scaleX(1)' },
+              },
+              'ring-expand': {
+                '0%': { transform: 'scale(0.1)', opacity: '1' },
+                '100%': { transform: 'scale(1.5)', opacity: '0' },
+              },
+              'icon-scale-in': {
+                '0%': { transform: 'scale(0.5) rotate(-15deg)', opacity: '0' },
+                '100%': { transform: 'scale(1) rotate(0deg)', opacity: '1' },
+              },
+              'pulse-glow': {
+                '0%, 100%': { filter: 'drop-shadow(0 0 8px rgba(10, 255, 168, 0.6))' },
+                '50%': { filter: 'drop-shadow(0 0 16px rgba(10, 255, 168, 1))' }
+              },
+              'text-glow': {
+                '0%, 100%': { textShadow: '0 0 5px rgba(10, 182, 255, 0.5), 0 0 10px rgba(10, 182, 255, 0.3)' },
+                '50%': { textShadow: '0 0 10px rgba(10, 182, 255, 0.8), 0 0 15px rgba(10, 182, 255, 0.5)' }
+              }
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-out forwards',
+              'fade-out': 'fadeOut 0.5s ease-in forwards',
+              'fade-in-up': 'fadeInUp 0.5s ease-out forwards',
+              'scale-x': 'scaleX 0.5s ease-out forwards',
+              'ring-expand': 'ring-expand 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards',
+              'icon-scale-in': 'icon-scale-in 0.5s ease-out forwards',
+              'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
+              'text-glow': 'text-glow 3s ease-in-out infinite',
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-dark text-white">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
